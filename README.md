@@ -6,9 +6,7 @@ a temporal frame-token encoder, four CLIP-initialized temporal Transformer
 blocks, frame-level contrastive learning, and an optional class-conditional
 domain adversary.
 
-This repository contains code only. It does not include datasets, frame lists,
-checkpoints, or pretrained weights. See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)
-for upstream attribution and license terms.
+
 
 ## Setup
 
